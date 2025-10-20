@@ -26,8 +26,11 @@ CONFIG = {
     ],
     
     # Signal thresholds
-    'min_technical_confidence': 30,  # Lower threshold for realistic signals
-    'min_llm_confidence': 50,  # LLM filters the rest
+    'min_tradingview_confidence': 50,  # TradingView signal strength (50-100)
+    'min_llm_confidence': 50,  # LLM approval threshold
+    
+    # Timeframe
+    'timeframe': 'H1',  # M1, M5, M15, M30, H1, H4, D1, W1
     
     # Risk Management
     'risk_percent': 0.02,  # 2% risk per trade
